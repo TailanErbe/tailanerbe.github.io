@@ -1,0 +1,1 @@
+var e=e=>/^\/en(\/|$)/.test(e);function t(t){let n=e(t);return{en:n,t:(e,t)=>n?t:e,ir:e=>n&&/^\/(?!en\/)/.test(e)&&!/\.\w+$/.test(e)?`/en${e}`:e,local:n?`en-US`:`pt-BR`}}export{t as n,e as t};

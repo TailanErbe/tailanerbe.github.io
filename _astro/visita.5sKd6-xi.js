@@ -1,0 +1,1 @@
+var e={ler(e){try{return sessionStorage.getItem(e)}catch{return null}},por(e,t){try{sessionStorage.setItem(e,t)}catch{}}};export{e as t};

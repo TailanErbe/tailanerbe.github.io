@@ -1,0 +1,1 @@
+import{t as e}from"./aparece.C-gjKY7d.js";import{n as t}from"./fundo.SRBkgNBr.js";import{n,t as r}from"./folha.C0fDgbXi.js";r(e.then(()=>t(document.querySelector(`.fundo`)))),n();

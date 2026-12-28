@@ -1,0 +1,1 @@
+function e(e,t){if(!t)return e.classList.remove(`acesa`);e.classList.toggle(`surge`,!e.classList.contains(`acesa`)),e.style.setProperty(`--x`,`${t.offsetLeft}px`),e.style.setProperty(`--y`,`${t.offsetTop}px`),e.style.setProperty(`--l`,`${t.offsetWidth}px`),e.style.setProperty(`--a`,`${t.offsetHeight}px`),e.classList.add(`acesa`)}export{e as t};

@@ -1,4 +1,4 @@
 Contact: mailto:tailan.erbe@gmail.com
-Expires: 2027-12-27T22:16:25.096Z
+Expires: 2027-12-28T01:41:39.111Z
 Preferred-Languages: pt, en
 Canonical: https://tailanerbe.github.io/.well-known/security.txt
